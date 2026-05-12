@@ -1,0 +1,6 @@
+{
+  "name": "Invoice",
+  "description": "A professional PDF invoice generator with auto-calculations and editable fields.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
